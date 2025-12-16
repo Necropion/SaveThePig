@@ -1,0 +1,84 @@
+# =========================
+# Maven / Build output
+# =========================
+target/
+*.jar
+*.war
+*.ear
+*.zip
+*.tar.gz
+*.rar
+
+# =========================
+# Spring Boot / App
+# =========================
+logs/
+*.log
+*.pid
+
+# =========================
+# Environment & Secrets (SENSITIVE)
+# =========================
+.env
+.env.*
+!.env.example
+
+application-*.yml
+application-*.yaml
+application-*.properties
+
+# Optional: ignore only local configs
+application-local.*
+application-dev.*
+application-prod.*
+
+# =========================
+# IDEs
+# =========================
+.idea/
+*.iml
+*.ipr
+*.iws
+
+.vscode/
+!.vscode/extensions.json
+
+# Eclipse / STS
+.classpath
+.project
+.settings/
+
+# NetBeans
+nbproject/
+.nb-gradle/
+
+# =========================
+# OS files
+# =========================
+.DS_Store
+Thumbs.db
+
+# =========================
+# Java
+# =========================
+*.class
+hs_err_pid*
+
+# =========================
+# Test & Coverage
+# =========================
+coverage/
+jacoco/
+*.exec
+
+# =========================
+# Temporary & Cache
+# =========================
+tmp/
+temp/
+.cache/
+
+# =========================
+# Docker (optional)
+# =========================
+docker-compose.override.yml
