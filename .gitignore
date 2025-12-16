@@ -1,0 +1,62 @@
+# =========================
+# Dependencies
+# =========================
+node_modules/
+
+# =========================
+# Build outputs
+# =========================
+dist/
+dist-ssr/
+build/
+
+# =========================
+# Environment variables (SENSITIVE)
+# ========================= 
+.env
+.env.*
+!.env.example
+
+# =========================
+# Logs
+# =========================
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+logs/
+*.log
+
+# =========================
+# OS / Editor files
+# =========================
+.DS_Store
+Thumbs.db
+
+.vscode/
+!.vscode/extensions.json
+
+.idea/
+*.swp
+*.swo
+
+# =========================
+# Cache & temp files
+# =========================
+.cache/
+.vite/
+.eslintcache
+.temp/
+.tmp/
+
+# =========================
+# Testing
+# =========================
+coverage/
+playwright-report/
+test-results/
+
+# =========================
+# Misc
+# =========================
+*.local
