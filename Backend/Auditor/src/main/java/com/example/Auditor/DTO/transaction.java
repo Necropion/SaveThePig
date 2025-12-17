@@ -2,7 +2,7 @@ package com.example.Auditor.DTO;
 
 import java.sql.Date;
 
-public class transaction {
+public class Transaction {
 
     public int id;
     public Date date;
